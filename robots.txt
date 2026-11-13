@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://finerigem.it/sitemap.xml
