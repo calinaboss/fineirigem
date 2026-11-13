@@ -280,12 +280,12 @@ if (btnReset) btnReset.addEventListener('click', resetAlunni);
 aggiornaStatoAlunni();
 
 const NOTIZIE_BREAKING = [
-    "notizia shock la 3b informatica non possiede consecutivamente per mesi due ore attaccate di centofante",
-    "notizia shock i termo hanno iniziato a funzionare da lunedi 9/11/2026",
-    "notizia shock tiron ha preso la prima sufficienza in fisica dopo 3 anni!",
-    "NEWS open day dell irigem sara sabato 21 novembre la mattina",
+    "NOTIZIA SHOCK! la 3b informatica non possiede consecutivamente per mesi due ore attaccate di centofante",
+    "NOTIZIA SHOCK! i termo hanno iniziato a funzionare da lunedi 9/11/2026",
+    "NOTIZIA SHOCK! tiron ha preso la prima sufficienza in fisica dopo 3 anni!",
+    "NEWS: open day dell irigem sara sabato 21 novembre la mattina",
     "gli studenti del terzo e quarto anno si stanno impegnando in dei progetti molto belli e difficili!",
-    "notizia shock fra poco non si userà un foglio dei bagni per segnare la gente ma si farà sul computer!"
+    "NOTIZIA SHOCK! fra poco non si userà un foglio dei bagni per segnare la gente ma si farà sul computer!"
 ];
 
 let indiceNotizia = 0;
@@ -293,12 +293,8 @@ const breakingTestoEl = document.getElementById('breaking-testo');
 
 function cambiaNotizia() {
     if (!breakingTestoEl) return;
-    breakingTestoEl.classList.add('scomparsa');
-    setTimeout(() => {
-        indiceNotizia = (indiceNotizia + 1) % NOTIZIE_BREAKING.length;
-        breakingTestoEl.innerText = NOTIZIE_BREAKING[indiceNotizia];
-        breakingTestoEl.classList.remove('scomparsa');
-    }, 350);
+    indiceNotizia = (indiceNotizia + 1) % NOTIZIE_BREAKING.length;
+    breakingTestoEl.textContent = NOTIZIE_BREAKING[indiceNotizia];
 }
 
 setInterval(cambiaNotizia, 5000);
