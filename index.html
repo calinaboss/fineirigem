@@ -5,14 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Fine IRIGEM - Timer Inizio e Fine Scuola | Countdown & Eventi</title>
     
-    <!-- SEO Meta Tags -->
     <meta name="description" content="Conto alla rovescia in tempo reale per la scuola I.R.I.GEM: timer inizio scuola, fine scuola, uscita GTA 6, eventi e orario italiano. Scopri quanto manca!">
     <meta name="keywords" content="IRIGEM, fine irigem, finerigem, timer irigem, conto alla rovescia irigem, fine scuola irigem, inizio scuola irigem, countdown scuola, data inizio scuola irigem, gta 6 release countdown, orario italiano">
     <meta name="author" content="I.R.I.GEM">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://finerigem.it/">
 
-    <!-- Open Graph / Facebook / WhatsApp / Telegram -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://finerigem.it/">
     <meta property="og:site_name" content="Fine IRIGEM">
@@ -21,13 +19,11 @@
     <meta property="og:image" content="https://finerigem.it/assets/icons/android-chrome-512x512.png">
     <meta property="og:locale" content="it_IT">
 
-    <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Fine IRIGEM - Timer Inizio e Fine Scuola | Countdown & Eventi">
     <meta name="twitter:description" content="Conto alla rovescia in tempo reale per la scuola I.R.I.GEM: timer inizio scuola, fine scuola, data uscita GTA 6 e orario italiano.">
     <meta name="twitter:image" content="https://finerigem.it/assets/icons/android-chrome-512x512.png">
 
-    <!-- Favicon & Touch Icons -->
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
@@ -35,7 +31,6 @@
     <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#020202">
 
-    <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -50,7 +45,6 @@
     }
     </script>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -60,166 +54,2376 @@
             <div class="logo">I.R.I.GEM</div>
         </div>
 
-        <div class="titolo-timer">INIZIO SCUOLA 14 sett 8:15 </div>
-        <div class="timer-principale" id="timer-inizio">
-            <div class="slot-tempo">
-                <div id="giorni-inizio" class="numero">00</div>
-                <div class="etichetta">GIORNI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="ore-inizio" class="numero">00</div>
-                <div class="etichetta">ORE</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="minuti-inizio" class="numero1">00</div>
-                <div class="etichetta">MINUTI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="secondi-inizio" class="numero1">00</div>
-                <div class="etichetta">SECONDI</div>
-            </div>
+        <div class="nav-sezioni">
+            <button class="btn-sezione attiva" id="tab-countdown" data-sezione="sezione-countdown">
+                COUNTDOWN
+            </button>
+            <button class="btn-sezione" id="tab-classe" data-sezione="sezione-classe">
+                CLASSE & ALUNNI
+            </button>
         </div>
 
-        <div class="titolo-timer">FINE SCUOLA 12 giugno 8:15 forse</div>
-        <div class="timer-principale" id="timer-fine">
-            <div class="slot-tempo">
-                <div id="giorni-fine" class="numero">00</div>
-                <div class="etichetta">GIORNI</div>
+        <section id="sezione-countdown" class="sezione-blocco attiva">
+            <div class="titolo-timer">INIZIO SCUOLA 14 sett 8:15 </div>
+            <div class="timer-principale" id="timer-inizio">
+                <div class="slot-tempo">
+                    <div id="giorni-inizio" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-inizio" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-inizio" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-inizio" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
             </div>
-            <div class="slot-tempo">
-                <div id="ore-fine" class="numero">00</div>
-                <div class="etichetta">ORE</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="minuti-fine" class="numero1">00</div>
-                <div class="etichetta">MINUTI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="secondi-fine" class="numero1">00</div>
-                <div class="etichetta">SECONDI</div>
-            </div>
-        </div>
 
-        <div class="titolo-timer">RILASCIO GTA 6 19 novembre </div>
-        <div class="timer-principale" id="timer-gta">
-            <div class="slot-tempo">
-                <div id="giorni-gta" class="numero">00</div>
-                <div class="etichetta">GIORNI</div>
+            <div class="titolo-timer">FINE SCUOLA 12 giugno 8:15 forse</div>
+            <div class="timer-principale" id="timer-fine">
+                <div class="slot-tempo">
+                    <div id="giorni-fine" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-fine" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-fine" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-fine" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
             </div>
-            <div class="slot-tempo">
-                <div id="ore-gta" class="numero">00</div>
-                <div class="etichetta">ORE</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="minuti-gta" class="numero1">00</div>
-                <div class="etichetta">MINUTI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="secondi-gta" class="numero1">00</div>
-                <div class="etichetta">SECONDI</div>
-            </div>
-        </div>
-        <div class="titolo-timer">FINE DEL MONDO</div>
-        <div class="timer-principale" id="timer-mondo">
-            <div class="slot-tempo">
-                <div id="anni-mondo" class="numero">5 Mld</div>
-                <div class="etichetta">ANNI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="giorni-mondo" class="numero">00</div>
-                <div class="etichetta">GIORNI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="ore-mondo" class="numero1">00</div>
-                <div class="etichetta">ORE</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="secondi-mondo" class="numero1">00</div>
-                <div class="etichetta">SECONDI</div>
-            </div>
-        </div>
 
-        <div class="titolo-timer">ANNO 2027</div>
-        <div class="timer-principale" id="timer-2027">
-            <div class="slot-tempo">
-                <div id="giorni-2027" class="numero">00</div>
-                <div class="etichetta">GIORNI</div>
+            <div class="titolo-timer">RILASCIO GTA 6 19 novembre </div>
+            <div class="timer-principale" id="timer-gta">
+                <div class="slot-tempo">
+                    <div id="giorni-gta" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-gta" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-gta" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-gta" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
             </div>
-            <div class="slot-tempo">
-                <div id="ore-2027" class="numero">00</div>
-                <div class="etichetta">ORE</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="minuti-2027" class="numero1">00</div>
-                <div class="etichetta">MINUTI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="secondi-2027" class="numero1">00</div>
-                <div class="etichetta">SECONDI</div>
-            </div>
-        </div>
 
-        <div class="titolo-timer">2 AGOSTO 2027: ECLISSI SOLARE TOTALE</div>
-        <div class="timer-principale" id="timer-eclissi">
-            <div class="slot-tempo">
-                <div id="giorni-eclissi" class="numero">00</div>
-                <div class="etichetta">GIORNI</div>
+            <div class="titolo-timer">BLACK FRIDAY 2026</div>
+            <div class="timer-principale" id="timer-blackfriday">
+                <div class="slot-tempo">
+                    <div id="giorni-blackfriday" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-blackfriday" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-blackfriday" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-blackfriday" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
             </div>
-            <div class="slot-tempo">
-                <div id="ore-eclissi" class="numero">00</div>
-                <div class="etichetta">ORE</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="minuti-eclissi" class="numero1">00</div>
-                <div class="etichetta">MINUTI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="secondi-eclissi" class="numero1">00</div>
-                <div class="etichetta">SECONDI</div>
-            </div>
-        </div>
 
-        <div class="titolo-timer">1 LUGLIO 2027: GRECIA PRESIDENZA UE</div>
-        <div class="timer-principale" id="timer-grecia">
-            <div class="slot-tempo">
-                <div id="giorni-grecia" class="numero">00</div>
-                <div class="etichetta">GIORNI</div>
+            <div class="titolo-timer">CYBER MONDAY 2026</div>
+            <div class="timer-principale" id="timer-cybermonday">
+                <div class="slot-tempo">
+                    <div id="giorni-cybermonday" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-cybermonday" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-cybermonday" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-cybermonday" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
             </div>
-            <div class="slot-tempo">
-                <div id="ore-grecia" class="numero">00</div>
-                <div class="etichetta">ORE</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="minuti-grecia" class="numero1">00</div>
-                <div class="etichetta">MINUTI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="secondi-grecia" class="numero1">00</div>
-                <div class="etichetta">SECONDI</div>
-            </div>
-        </div>
 
-   
-        <div class="titolo-timer">ORARIO ITALIANO ATTUALE</div>
-        <div class="timer-principale" id="orologio-italiano">
-            <div class="slot-tempo">
-                <div id="ore-ita" class="numero">00</div>
-                <div class="etichetta">ORE</div>
+            <div class="titolo-timer">PICCO GEMINIDI STELLE CADENTI 2026</div>
+            <div class="timer-principale" id="timer-geminidi">
+                <div class="slot-tempo">
+                    <div id="giorni-geminidi" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-geminidi" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-geminidi" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-geminidi" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
             </div>
-            <div class="slot-tempo">
-                <div id="minuti-ita" class="numero">00</div>
-                <div class="etichetta">MINUTI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="secondi-ita" class="numero1">00</div>
-                <div class="etichetta">SECONDI</div>
-            </div>
-            <div class="slot-tempo">
-                <div id="msec-ita" class="numero1">000</div>
-                <div class="etichetta">MILLISEC</div>
-            </div>
-        </div>
 
+            <div class="titolo-timer">SOLSTIZIO D'INVERNO 2026</div>
+            <div class="timer-principale" id="timer-inverno">
+                <div class="slot-tempo">
+                    <div id="giorni-inverno" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-inverno" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-inverno" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-inverno" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">INIZIO VACANZE DI NATALE 2026</div>
+            <div class="timer-principale" id="timer-vacanze-natale">
+                <div class="slot-tempo">
+                    <div id="giorni-vacanze-natale" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-vacanze-natale" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-vacanze-natale" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-vacanze-natale" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">NATALE 2026</div>
+            <div class="timer-principale" id="timer-natale">
+                <div class="slot-tempo">
+                    <div id="giorni-natale" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-natale" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-natale" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-natale" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">SANTO STEFANO 2026</div>
+            <div class="timer-principale" id="timer-santostefano">
+                <div class="slot-tempo">
+                    <div id="giorni-santostefano" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-santostefano" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-santostefano" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-santostefano" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">NOTTE DI SAN SILVESTRO 2026</div>
+            <div class="timer-principale" id="timer-silvestro26">
+                <div class="slot-tempo">
+                    <div id="giorni-silvestro26" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-silvestro26" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-silvestro26" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-silvestro26" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2027</div>
+            <div class="timer-principale" id="timer-2027">
+                <div class="slot-tempo">
+                    <div id="giorni-2027" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2027" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2027" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2027" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">EPIFANIA 2027</div>
+            <div class="timer-principale" id="timer-epifania">
+                <div class="slot-tempo">
+                    <div id="giorni-epifania" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-epifania" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-epifania" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-epifania" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">CARNEVALE (MARTEDÌ GRASSO) 2027</div>
+            <div class="timer-principale" id="timer-carnevale">
+                <div class="slot-tempo">
+                    <div id="giorni-carnevale" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-carnevale" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-carnevale" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-carnevale" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">SAN VALENTINO 2027</div>
+            <div class="timer-principale" id="timer-sanvalentino">
+                <div class="slot-tempo">
+                    <div id="giorni-sanvalentino" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-sanvalentino" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-sanvalentino" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-sanvalentino" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">SUPER BOWL LXI 2027</div>
+            <div class="timer-principale" id="timer-superbowl">
+                <div class="slot-tempo">
+                    <div id="giorni-superbowl" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-superbowl" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-superbowl" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-superbowl" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">BEPICOLOMBO ARRIVO SU MERCURIO</div>
+            <div class="timer-principale" id="timer-bepicolombo">
+                <div class="slot-tempo">
+                    <div id="giorni-bepicolombo" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-bepicolombo" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-bepicolombo" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-bepicolombo" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FESTA DEL PAPÀ 2027</div>
+            <div class="timer-principale" id="timer-festapapa">
+                <div class="slot-tempo">
+                    <div id="giorni-festapapa" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-festapapa" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-festapapa" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-festapapa" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">EQUINOZIO DI PRIMAVERA 2027</div>
+            <div class="timer-principale" id="timer-primavera">
+                <div class="slot-tempo">
+                    <div id="giorni-primavera" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-primavera" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-primavera" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-primavera" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">CAMBIO ORA LEGALE 2027</div>
+            <div class="timer-principale" id="timer-oralegale">
+                <div class="slot-tempo">
+                    <div id="giorni-oralegale" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-oralegale" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-oralegale" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-oralegale" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">PASQUA 2027</div>
+            <div class="timer-principale" id="timer-pasqua">
+                <div class="slot-tempo">
+                    <div id="giorni-pasqua" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-pasqua" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-pasqua" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-pasqua" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">PASQUETTA 2027</div>
+            <div class="timer-principale" id="timer-pasquetta">
+                <div class="slot-tempo">
+                    <div id="giorni-pasquetta" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-pasquetta" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-pasquetta" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-pasquetta" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">PESCE D'APRILE 2027</div>
+            <div class="timer-principale" id="timer-pesceaprile">
+                <div class="slot-tempo">
+                    <div id="giorni-pesceaprile" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-pesceaprile" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-pesceaprile" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-pesceaprile" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">GIORNATA DELLA TERRA (EARTH DAY) 2027</div>
+            <div class="timer-principale" id="timer-earthday">
+                <div class="slot-tempo">
+                    <div id="giorni-earthday" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-earthday" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-earthday" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-earthday" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FESTA DELLA LIBERAZIONE 2027</div>
+            <div class="timer-principale" id="timer-liberazione">
+                <div class="slot-tempo">
+                    <div id="giorni-liberazione" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-liberazione" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-liberazione" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-liberazione" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FESTA DEL LAVORO 2027</div>
+            <div class="timer-principale" id="timer-lavoro">
+                <div class="slot-tempo">
+                    <div id="giorni-lavoro" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-lavoro" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-lavoro" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-lavoro" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">LANCIO TELESCOPIO ROMAN NASA</div>
+            <div class="timer-principale" id="timer-romannasa">
+                <div class="slot-tempo">
+                    <div id="giorni-romannasa" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-romannasa" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-romannasa" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-romannasa" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FESTA DELLA MAMMA 2027</div>
+            <div class="timer-principale" id="timer-festamamma">
+                <div class="slot-tempo">
+                    <div id="giorni-festamamma" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-festamamma" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-festamamma" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-festamamma" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FESTA DELLA REPUBBLICA 2027</div>
+            <div class="timer-principale" id="timer-repubblica">
+                <div class="slot-tempo">
+                    <div id="giorni-repubblica" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-repubblica" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-repubblica" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-repubblica" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FINALE UEFA CHAMPIONS LEAGUE 2027</div>
+            <div class="timer-principale" id="timer-champions27">
+                <div class="slot-tempo">
+                    <div id="giorni-champions27" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-champions27" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-champions27" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-champions27" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ESAMI DI STATO MATURITÀ 2027</div>
+            <div class="timer-principale" id="timer-maturita">
+                <div class="slot-tempo">
+                    <div id="giorni-maturita" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-maturita" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-maturita" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-maturita" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">SOLSTIZIO D'ESTATE 2027</div>
+            <div class="timer-principale" id="timer-estate">
+                <div class="slot-tempo">
+                    <div id="giorni-estate" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-estate" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-estate" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-estate" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">TORNEO DI WIMBLEDON 2027</div>
+            <div class="timer-principale" id="timer-wimbledon">
+                <div class="slot-tempo">
+                    <div id="giorni-wimbledon" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-wimbledon" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-wimbledon" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-wimbledon" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">1 LUGLIO 2027: GRECIA PRESIDENZA UE</div>
+            <div class="timer-principale" id="timer-grecia">
+                <div class="slot-tempo">
+                    <div id="giorni-grecia" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-grecia" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-grecia" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-grecia" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">2 AGOSTO 2027: ECLISSI SOLARE TOTALE</div>
+            <div class="timer-principale" id="timer-eclissi">
+                <div class="slot-tempo">
+                    <div id="giorni-eclissi" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-eclissi" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-eclissi" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-eclissi" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">NOTTE DI SAN LORENZO STELLE CADENTI 2027</div>
+            <div class="timer-principale" id="timer-sanlorenzo">
+                <div class="slot-tempo">
+                    <div id="giorni-sanlorenzo" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-sanlorenzo" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-sanlorenzo" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-sanlorenzo" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">PICCO PERSEIDI 2027</div>
+            <div class="timer-principale" id="timer-perseidi">
+                <div class="slot-tempo">
+                    <div id="giorni-perseidi" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-perseidi" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-perseidi" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-perseidi" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FERRAGOSTO 2027</div>
+            <div class="timer-principale" id="timer-ferragosto">
+                <div class="slot-tempo">
+                    <div id="giorni-ferragosto" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-ferragosto" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-ferragosto" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-ferragosto" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">INIZIO SERIE A 2027/2028</div>
+            <div class="timer-principale" id="timer-seriea27">
+                <div class="slot-tempo">
+                    <div id="giorni-seriea27" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-seriea27" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-seriea27" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-seriea27" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">GRAN PREMIO F1 MONZA 2027</div>
+            <div class="timer-principale" id="timer-f1monza">
+                <div class="slot-tempo">
+                    <div id="giorni-f1monza" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-f1monza" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-f1monza" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-f1monza" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">EQUINOZIO D'AUTUNNO 2027</div>
+            <div class="timer-principale" id="timer-autunno">
+                <div class="slot-tempo">
+                    <div id="giorni-autunno" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-autunno" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-autunno" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-autunno" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">COPPA DEL MONDO DI RUGBY 2027</div>
+            <div class="timer-principale" id="timer-rugby27">
+                <div class="slot-tempo">
+                    <div id="giorni-rugby27" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-rugby27" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-rugby27" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-rugby27" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">USCITA THE WITCHER 4 STIMATA</div>
+            <div class="timer-principale" id="timer-witcher4">
+                <div class="slot-tempo">
+                    <div id="giorni-witcher4" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-witcher4" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-witcher4" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-witcher4" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FESTA DEI NONNI 2027</div>
+            <div class="timer-principale" id="timer-festanonni">
+                <div class="slot-tempo">
+                    <div id="giorni-festanonni" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-festanonni" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-festanonni" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-festanonni" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">COMETA DI ENCKE PERIELIO 2027</div>
+            <div class="timer-principale" id="timer-encke">
+                <div class="slot-tempo">
+                    <div id="giorni-encke" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-encke" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-encke" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-encke" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">HALLOWEEN 2027</div>
+            <div class="timer-principale" id="timer-halloween">
+                <div class="slot-tempo">
+                    <div id="giorni-halloween" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-halloween" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-halloween" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-halloween" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">GIORNO DEI MORTI 2027</div>
+            <div class="timer-principale" id="timer-morti">
+                <div class="slot-tempo">
+                    <div id="giorni-morti" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-morti" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-morti" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-morti" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">USCITA THE ELDER SCROLLS VI STIMATA</div>
+            <div class="timer-principale" id="timer-tes6">
+                <div class="slot-tempo">
+                    <div id="giorni-tes6" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-tes6" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-tes6" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-tes6" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">IMMACOLATA CONCEZIONE 2027</div>
+            <div class="timer-principale" id="timer-immacolata">
+                <div class="slot-tempo">
+                    <div id="giorni-immacolata" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-immacolata" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-immacolata" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-immacolata" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">NOTTE DI SAN SILVESTRO 2027</div>
+            <div class="timer-principale" id="timer-silvestro27">
+                <div class="slot-tempo">
+                    <div id="giorni-silvestro27" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-silvestro27" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-silvestro27" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-silvestro27" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2028</div>
+            <div class="timer-principale" id="timer-2028">
+                <div class="slot-tempo">
+                    <div id="giorni-2028" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2028" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2028" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2028" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">26 GENNAIO 2028: ECLISSI ANULARE</div>
+            <div class="timer-principale" id="timer-eclissi28">
+                <div class="slot-tempo">
+                    <div id="giorni-eclissi28" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-eclissi28" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-eclissi28" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-eclissi28" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO BISESTILE 2028 (29 FEBBRAIO)</div>
+            <div class="timer-principale" id="timer-bisestile">
+                <div class="slot-tempo">
+                    <div id="giorni-bisestile" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-bisestile" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-bisestile" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-bisestile" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">INIZIO PRIMAVERA ASTRONOMICA 2028</div>
+            <div class="timer-principale" id="timer-primavera28">
+                <div class="slot-tempo">
+                    <div id="giorni-primavera28" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-primavera28" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-primavera28" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-primavera28" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">PASQUA 2028</div>
+            <div class="timer-principale" id="timer-pasqua28">
+                <div class="slot-tempo">
+                    <div id="giorni-pasqua28" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-pasqua28" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-pasqua28" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-pasqua28" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FINALE UEFA CHAMPIONS LEAGUE 2028</div>
+            <div class="timer-principale" id="timer-champions28">
+                <div class="slot-tempo">
+                    <div id="giorni-champions28" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-champions28" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-champions28" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-champions28" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">9 GIUGNO 2028: UEFA EURO 2028</div>
+            <div class="timer-principale" id="timer-euro2028">
+                <div class="slot-tempo">
+                    <div id="giorni-euro2028" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-euro2028" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-euro2028" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-euro2028" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">SOLSTIZIO D'ESTATE 2028</div>
+            <div class="timer-principale" id="timer-estate28">
+                <div class="slot-tempo">
+                    <div id="giorni-estate28" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-estate28" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-estate28" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-estate28" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">LANCIO MISSIONE TITANO DRAGONFLY NASA</div>
+            <div class="timer-principale" id="timer-dragonfly">
+                <div class="slot-tempo">
+                    <div id="giorni-dragonfly" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-dragonfly" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-dragonfly" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-dragonfly" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">14 LUGLIO 2028: OLIMPIADI LOS ANGELES</div>
+            <div class="timer-principale" id="timer-olimpiadi">
+                <div class="slot-tempo">
+                    <div id="giorni-olimpiadi" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-olimpiadi" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-olimpiadi" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-olimpiadi" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">GIOCHI PARALIMPICI LOS ANGELES 2028</div>
+            <div class="timer-principale" id="timer-paralimpiadi">
+                <div class="slot-tempo">
+                    <div id="giorni-paralimpiadi" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-paralimpiadi" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-paralimpiadi" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-paralimpiadi" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">SOLSTIZIO D'INVERNO 2028</div>
+            <div class="timer-principale" id="timer-inverno28">
+                <div class="slot-tempo">
+                    <div id="giorni-inverno28" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-inverno28" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-inverno28" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-inverno28" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ECLISSI LUNARE TOTALE 2028</div>
+            <div class="timer-principale" id="timer-eclissilunare">
+                <div class="slot-tempo">
+                    <div id="giorni-eclissilunare" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-eclissilunare" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-eclissilunare" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-eclissilunare" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">NOTTE DI SAN SILVESTRO 2028</div>
+            <div class="timer-principale" id="timer-silvestro28">
+                <div class="slot-tempo">
+                    <div id="giorni-silvestro28" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-silvestro28" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-silvestro28" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-silvestro28" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2029</div>
+            <div class="timer-principale" id="timer-2029">
+                <div class="slot-tempo">
+                    <div id="giorni-2029" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2029" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2029" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2029" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">13 APRILE 2029: PASSAGGIO ASTEROIDE APOPHIS</div>
+            <div class="timer-principale" id="timer-apophis">
+                <div class="slot-tempo">
+                    <div id="giorni-apophis" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-apophis" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-apophis" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-apophis" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">USCITA FILM AVATAR 4</div>
+            <div class="timer-principale" id="timer-avatar4">
+                <div class="slot-tempo">
+                    <div id="giorni-avatar4" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-avatar4" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-avatar4" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-avatar4" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2030</div>
+            <div class="timer-principale" id="timer-2030">
+                <div class="slot-tempo">
+                    <div id="giorni-2030" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2030" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2030" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2030" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">OLIMPIADI INVERNALI 2030</div>
+            <div class="timer-principale" id="timer-olimpiadi-inv">
+                <div class="slot-tempo">
+                    <div id="giorni-olimpiadi-inv" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-olimpiadi-inv" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-olimpiadi-inv" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-olimpiadi-inv" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">8 GIUGNO 2030: COPPA DEL MONDO FIFA 2030</div>
+            <div class="timer-principale" id="timer-mondiali">
+                <div class="slot-tempo">
+                    <div id="giorni-mondiali" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-mondiali" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-mondiali" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-mondiali" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">EXPO MONDIALE RIYADH 2030</div>
+            <div class="timer-principale" id="timer-expo">
+                <div class="slot-tempo">
+                    <div id="giorni-expo" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-expo" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-expo" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-expo" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FINE OBIETTIVI ONU AGENDA 2030</div>
+            <div class="timer-principale" id="timer-agenda2030">
+                <div class="slot-tempo">
+                    <div id="giorni-agenda2030" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-agenda2030" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-agenda2030" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-agenda2030" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2031</div>
+            <div class="timer-principale" id="timer-2031">
+                <div class="slot-tempo">
+                    <div id="giorni-2031" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2031" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2031" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2031" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">SONDA JUICE ARRIVO SU GIOVE</div>
+            <div class="timer-principale" id="timer-juicegiove">
+                <div class="slot-tempo">
+                    <div id="giorni-juicegiove" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-juicegiove" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-juicegiove" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-juicegiove" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">USCITA FILM AVATAR 5</div>
+            <div class="timer-principale" id="timer-avatar5">
+                <div class="slot-tempo">
+                    <div id="giorni-avatar5" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-avatar5" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-avatar5" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-avatar5" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">INAUGURAZIONE PONTE SULLO STRETTO STIMATA</div>
+            <div class="timer-principale" id="timer-ponte">
+                <div class="slot-tempo">
+                    <div id="giorni-ponte" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-ponte" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-ponte" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-ponte" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">OLIMPIADI BRISBANE 2032</div>
+            <div class="timer-principale" id="timer-brisbane">
+                <div class="slot-tempo">
+                    <div id="giorni-brisbane" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-brisbane" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-brisbane" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-brisbane" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">TRANSITO DI MERCURIO DAVANTI AL SOLE</div>
+            <div class="timer-principale" id="timer-transitomercurio">
+                <div class="slot-tempo">
+                    <div id="giorni-transitomercurio" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-transitomercurio" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-transitomercurio" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-transitomercurio" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">PASSAGGIO ASTEROIDE 2024 YR4</div>
+            <div class="timer-principale" id="timer-yr4">
+                <div class="slot-tempo">
+                    <div id="giorni-yr4" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-yr4" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-yr4" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-yr4" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2033</div>
+            <div class="timer-principale" id="timer-2033">
+                <div class="slot-tempo">
+                    <div id="giorni-2033" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2033" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2033" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2033" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ECLISSI SOLARE TOTALE MEDITERRANEO 2034</div>
+            <div class="timer-principale" id="timer-eclissi34">
+                <div class="slot-tempo">
+                    <div id="giorni-eclissi34" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-eclissi34" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-eclissi34" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-eclissi34" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">COPPA DEL MONDO FIFA 2034 ARABIA SAUDITA</div>
+            <div class="timer-principale" id="timer-mondiali34">
+                <div class="slot-tempo">
+                    <div id="giorni-mondiali34" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-mondiali34" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-mondiali34" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-mondiali34" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">SUPERLUNA PIÙ GRANDE DEL DECENNIO</div>
+            <div class="timer-principale" id="timer-superluna">
+                <div class="slot-tempo">
+                    <div id="giorni-superluna" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-superluna" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-superluna" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-superluna" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">TELESCOPIO GRAVITAZIONALE LISA ESA</div>
+            <div class="timer-principale" id="timer-lisaesa">
+                <div class="slot-tempo">
+                    <div id="giorni-lisaesa" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-lisaesa" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-lisaesa" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-lisaesa" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2035: PRIMA MISSIONE UMANA SU MARTE</div>
+            <div class="timer-principale" id="timer-marte">
+                <div class="slot-tempo">
+                    <div id="giorni-marte" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-marte" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-marte" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-marte" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2036</div>
+            <div class="timer-principale" id="timer-2036">
+                <div class="slot-tempo">
+                    <div id="giorni-2036" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2036" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2036" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2036" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2037</div>
+            <div class="timer-principale" id="timer-2037">
+                <div class="slot-tempo">
+                    <div id="giorni-2037" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2037" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2037" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2037" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2038</div>
+            <div class="timer-principale" id="timer-2038">
+                <div class="slot-tempo">
+                    <div id="giorni-2038" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2038" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2038" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2038" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">BUG DEI SISTEMI UNIX TIME STAMP Y2K38</div>
+            <div class="timer-principale" id="timer-y2k38">
+                <div class="slot-tempo">
+                    <div id="giorni-y2k38" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-y2k38" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-y2k38" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-y2k38" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2039</div>
+            <div class="timer-principale" id="timer-2039">
+                <div class="slot-tempo">
+                    <div id="giorni-2039" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2039" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2039" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2039" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2040</div>
+            <div class="timer-principale" id="timer-2040">
+                <div class="slot-tempo">
+                    <div id="giorni-2040" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2040" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2040" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2040" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">CONGIUNZIONE RARA SATURNO E GIOVE</div>
+            <div class="timer-principale" id="timer-congiunzione40">
+                <div class="slot-tempo">
+                    <div id="giorni-congiunzione40" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-congiunzione40" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-congiunzione40" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-congiunzione40" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ECLISSI SOLARE TOTALE 2044</div>
+            <div class="timer-principale" id="timer-eclissi44">
+                <div class="slot-tempo">
+                    <div id="giorni-eclissi44" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-eclissi44" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-eclissi44" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-eclissi44" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2045</div>
+            <div class="timer-principale" id="timer-2045">
+                <div class="slot-tempo">
+                    <div id="giorni-2045" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2045" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2045" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2045" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">CENTENARIO FINE SECONDA GUERRA MONDIALE</div>
+            <div class="timer-principale" id="timer-secondaguerra">
+                <div class="slot-tempo">
+                    <div id="giorni-secondaguerra" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-secondaguerra" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-secondaguerra" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-secondaguerra" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">BICENTENARIO REPUBBLICA ITALIANA</div>
+            <div class="timer-principale" id="timer-bicentenariorep">
+                <div class="slot-tempo">
+                    <div id="giorni-bicentenariorep" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-bicentenariorep" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-bicentenariorep" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-bicentenariorep" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2050: TRANSIZIONE NET ZERO UE</div>
+            <div class="timer-principale" id="timer-2050">
+                <div class="slot-tempo">
+                    <div id="giorni-2050" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2050" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2050" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2050" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2060</div>
+            <div class="timer-principale" id="timer-2060">
+                <div class="slot-tempo">
+                    <div id="giorni-2060" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2060" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2060" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2060" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">BICENTENARIO UNITÀ D'ITALIA</div>
+            <div class="timer-principale" id="timer-bicentenariounita">
+                <div class="slot-tempo">
+                    <div id="giorni-bicentenariounita" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-bicentenariounita" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-bicentenariounita" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-bicentenariounita" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">PASSAGGIO COMETA DI HALLEY</div>
+            <div class="timer-principale" id="timer-halley">
+                <div class="slot-tempo">
+                    <div id="giorni-halley" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-halley" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-halley" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-halley" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">CENTENARIO SBARCO SULLA LUNA APOLLO 11</div>
+            <div class="timer-principale" id="timer-centenarioapollo">
+                <div class="slot-tempo">
+                    <div id="giorni-centenarioapollo" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-centenarioapollo" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-centenarioapollo" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-centenarioapollo" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2077</div>
+            <div class="timer-principale" id="timer-2077">
+                <div class="slot-tempo">
+                    <div id="giorni-2077" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2077" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2077" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2077" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2080</div>
+            <div class="timer-principale" id="timer-2080">
+                <div class="slot-tempo">
+                    <div id="giorni-2080" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2080" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2080" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2080" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ECLISSI SOLARE TOTALE LONDRA 2090</div>
+            <div class="timer-principale" id="timer-eclissi90">
+                <div class="slot-tempo">
+                    <div id="giorni-eclissi90" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-eclissi90" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-eclissi90" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-eclissi90" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2099</div>
+            <div class="timer-principale" id="timer-2099">
+                <div class="slot-tempo">
+                    <div id="giorni-2099" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2099" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2099" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2099" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2100</div>
+            <div class="timer-principale" id="timer-2100">
+                <div class="slot-tempo">
+                    <div id="giorni-2100" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2100" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2100" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2100" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FINE DEL 21° SECOLO (NOTTE DEL 2100)</div>
+            <div class="timer-principale" id="timer-fine21secolo">
+                <div class="slot-tempo">
+                    <div id="giorni-fine21secolo" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-fine21secolo" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-fine21secolo" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-fine21secolo" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">INIZIO DEL 22° SECOLO</div>
+            <div class="timer-principale" id="timer-22secolo">
+                <div class="slot-tempo">
+                    <div id="giorni-22secolo" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-22secolo" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-22secolo" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-22secolo" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">TRANSITO DI VENERE DAVANTI AL SOLE</div>
+            <div class="timer-principale" id="timer-transitovenere">
+                <div class="slot-tempo">
+                    <div id="giorni-transitovenere" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-transitovenere" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-transitovenere" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-transitovenere" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">RITORNO DELLA COMETA SWIFT-TUTTLE</div>
+            <div class="timer-principale" id="timer-swifttuttle">
+                <div class="slot-tempo">
+                    <div id="giorni-swifttuttle" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-swifttuttle" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-swifttuttle" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-swifttuttle" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 2500</div>
+            <div class="timer-principale" id="timer-2500">
+                <div class="slot-tempo">
+                    <div id="giorni-2500" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-2500" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-2500" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-2500" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ANNO 3000</div>
+            <div class="timer-principale" id="timer-3000">
+                <div class="slot-tempo">
+                    <div id="giorni-3000" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-3000" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-3000" class="numero1">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-3000" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">FINE DEL MONDO</div>
+            <div class="timer-principale" id="timer-mondo">
+                <div class="slot-tempo">
+                    <div id="anni-mondo" class="numero">5 Mld</div>
+                    <div class="etichetta">ANNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="giorni-mondo" class="numero">00</div>
+                    <div class="etichetta">GIORNI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="ore-mondo" class="numero1">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-mondo" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+            </div>
+
+            <div class="titolo-timer">ORARIO ITALIANO ATTUALE</div>
+            <div class="timer-principale" id="orologio-italiano">
+                <div class="slot-tempo">
+                    <div id="ore-ita" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-ita" class="numero">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-ita" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="msec-ita" class="numero1">000</div>
+                    <div class="etichetta">MILLISEC</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sezione-classe" class="sezione-blocco">
+
+            <div class="titolo-timer">ORARIO ITALIANO ATTUALE</div>
+            <div class="timer-principale" id="orologio-classe">
+                <div class="slot-tempo">
+                    <div id="ore-ita-classe" class="numero">00</div>
+                    <div class="etichetta">ORE</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="minuti-ita-classe" class="numero">00</div>
+                    <div class="etichetta">MINUTI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="secondi-ita-classe" class="numero1">00</div>
+                    <div class="etichetta">SECONDI</div>
+                </div>
+                <div class="slot-tempo">
+                    <div id="msec-ita-classe" class="numero1">000</div>
+                    <div class="etichetta">MILLISEC</div>
+                </div>
+            </div>
+
+            <button id="btn-apri-lim" class="btn-principale" style="margin-bottom: 24px;">
+                MOSTRA ORARIO ALLA LIM
+            </button>
+
+            <div class="titolo-timer">ESTRAZIONE CASUALE ALUNNO</div>
+            
+            <textarea id="textarea-nomi" class="textarea-minimale" rows="4" placeholder="Scrivi o incolla qui i nomi degli alunni (uno per riga)..."></textarea>
+
+            <div class="box-estratto-minimale" id="box-estratto-minimale">
+                <div class="etichetta" id="stato-estrazione">IN ATTESA</div>
+                <div class="nome-estratto-testo" id="nome-estratto-display">---</div>
+            </div>
+
+            <div class="riga-bottoni">
+                <button id="btn-estrai-alunno" class="btn-principale">
+                    ESTRAI ALUNNO
+                </button>
+                <button id="btn-reset-alunni" class="btn-secondario">
+                    RESET
+                </button>
+            </div>
+
+            <div class="blocco-elenchi-alunni">
+                <div class="titolo-timer">RIMANENTI (<span id="num-rimasti">0</span>)</div>
+                <div class="elenco-testo-semplice" id="lista-rimasti">Nessun alunno inserito</div>
+
+                <div class="titolo-timer" style="margin-top: 14px;">GIÀ ESTRATTI (<span id="num-estratti">0</span>)</div>
+                <div class="elenco-testo-semplice sbarrati" id="lista-estratti">Nessun alunno estratto</div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <div id="lim-overlay" class="lim-overlay">
+        <button id="btn-chiudi-lim" class="btn-esci-lim">
+            Esci dall'orario
+        </button>
+
+        <div class="lim-centro">
+            <div class="lim-titolo">ORARIO ITALIANO</div>
+            <div class="lim-orologio">
+                <span id="lim-ore">00</span>
+                <span>:</span>
+                <span id="lim-minuti">00</span>
+                <span>:</span>
+                <span id="lim-secondi" style="color: #2563eb;">00</span>
+            </div>
+            <div class="lim-data" id="lim-data">---</div>
+        </div>
+    </div>
+
+    <div class="barra-breaking-news">
+        <div class="barra-breaking-contenuto">
+            <img src="assets/images/breakingnews.png" alt="Breaking News" class="breaking-badge-img">
+            <div class="breaking-testo" id="breaking-testo">notizia shock la 3b informatica non possiede consecutivamente per mesi due ore attaccate di centofante</div>
+        </div>
     </div>
 
     <script src="js/script.js"></script>
