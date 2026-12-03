@@ -289,11 +289,12 @@ const NOTIZIE_BREAKING = [
     "NOTIZIA SHOCK! fra poco iniziano le vacanze di natale, guardalo sul countdown!",
     "NOTIZIA SHOCK! i termo hanno riniziato a funzionare!",
     "NEWS! open day 2 inizia il 12 dicembre!",
-    "NEWS! ho preso 2 in problemi reali!",
+    "NEWS! ciao ",
     "NEWS! contattato 30 aziende per lo stage e 2 hanno risposto!",
     "NEWS! gheorghe non sa cosa significa fanciullo!",
     "NEWS! tra pochissimo gheorghe si sposa!",
     "NEWS! gheorghe venerdi 03/12/26 ha lesame teorico per la patente !",
+     "NEWS! i laboratori orientanti del 02/12/26 sono andati bene!",
 ];
 
 let indiceNotizia = 0;
