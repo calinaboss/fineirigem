@@ -283,9 +283,17 @@ const NOTIZIE_BREAKING = [
     "NOTIZIA SHOCK! la 3b informatica non possiede consecutivamente per mesi due ore attaccate di centofante",
     "NOTIZIA SHOCK! i termo hanno iniziato a funzionare da lunedi 9/11/2026",
     "NOTIZIA SHOCK! tiron ha preso la prima sufficienza in fisica dopo 3 anni!",
-    "NEWS: open day dell irigem sara sabato 21 novembre la mattina",
+    "NEWS: open day dell irigem del 21 sono andati bene.",
     "gli studenti del terzo e quarto anno si stanno impegnando in dei progetti molto belli e difficili!",
-    "NOTIZIA SHOCK! fra poco non si userà un foglio dei bagni per segnare la gente ma si farà sul computer!"
+    "NOTIZIA SHOCK! fra poco non si userà un foglio dei bagni per segnare la gente ma si farà sul computer!",
+    "NOTIZIA SHOCK! fra poco iniziano le vacanze di natale, guardalo sul countdown!",
+    "NOTIZIA SHOCK! i termo hanno riniziato a funzionare!",
+    "NEWS! open day 2 inizia il 12 dicembre!",
+    "NEWS! ho preso 2 in problemi reali!",
+    "NEWS! contattato 30 aziende per lo stage e 2 hanno risposto!",
+    "NEWS! gheorghe non sa cosa significa fanciullo!",
+    "NEWS! tra pochissimo gheorghe si sposa!",
+    "NEWS! gheorghe venerdi 03/12/26 ha lesame teorico per la patente !",
 ];
 
 let indiceNotizia = 0;
